@@ -1,0 +1,19 @@
+# Build outputs
+*.iml
+.gradle/
+.idea/
+/local.properties
+/build/
+app/build/
+/captures
+.externalNativeBuild/
+.cxx/
+
+# Keystore / signing
+*.jks
+*.keystore
+release-key*
+
+# OS
+.DS_Store
+Thumbs.db

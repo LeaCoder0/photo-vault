@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Lock shackle (U-shape top arc) -->
+    <path
+        android:pathData="M36,54 L36,42 A18,20 0 0,1 72,42 L72,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="7"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round" />
+
+    <!-- Lock body -->
+    <path
+        android:pathData="M28,54 Q28,50 32,50 L76,50 Q80,50 80,54 L80,80 Q80,84 76,84 L32,84 Q28,84 28,80 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Keyhole circle -->
+    <path
+        android:pathData="M54,63 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"
+        android:fillColor="#1E2850" />
+
+    <!-- Keyhole notch -->
+    <path
+        android:pathData="M51,68 L57,68 L55,78 L53,78 Z"
+        android:fillColor="#1E2850" />
+
+</vector>
